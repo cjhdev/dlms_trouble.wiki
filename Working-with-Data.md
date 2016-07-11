@@ -1,6 +1,7 @@
 Often in testing a DLMS enabled device you will end up needing to convert object attributes to and from the wire format called AXDR. Perhaps you were given a binary message to analyse, or perhaps you are building a test system to validate different parts of your smart meter solution.
 
-`require 'dlms_trouble'
+~~~
+require 'dlms_trouble'
 require 'pp'
 include DLMSTrouble
 
@@ -13,6 +14,4 @@ dtype = DTypeDecode.from_axdr(axdr)
 # print representation of dtype to terminal
 puts "DType:"
 pp dtype
-
-
-`
+~~~
