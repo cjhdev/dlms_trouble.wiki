@@ -1,4 +1,4 @@
-Often when testing a DLMS enabled device you will want to convert attribute and method data structures from wire format (AXDR) to local types and back again. DLMSTrouble supports this activity with DType, DTypeSchema, DTypeValidate, and DTypeDecode classes.
+Often when testing a DLMS enabled device you will need to convert attribute and method data structures from wire format (AXDR) to local types and back again. DLMSTrouble supports this activity with DType, DTypeSchema, DTypeValidate, and DTypeDecode classes.
 
 # Decoding AXDR into DType Objects
 
