@@ -64,11 +64,10 @@ In this example _axdr_ decodes to a `compact-array` of a `structure` that repeat
 
 # Defining a DType Schema
 
-After initialising a DType object from an AXDR string, the next task is often to check that the result is what you were expecting. The DTypeSchema class exists to help with this task.
+After initialising a DType object from an AXDR string, often the next task is to check that the result is what you were expecting. The DTypeSchema class exists to help with this task.
 
 ~~~ruby
 require 'dlms_trouble'
-require 'pp'
 include DLMSTrouble
 axdr = "\x13\x02\x03\x19\x06\x06\x28\x07\xe0\x07\x0a\x07\x08\x00\x00\x00\x00\x3c\x08\x00\x00\x00\x00\x00\x00\x03\x2a\x07\xe0\x07\x0a\x07\x08\x1e\x00\x00\x00\x3c\x08\x00\x00\x00\x01\x00\x00\x03\x34"
 dtype = DTypeDecode.from_axdr(axdr)
@@ -143,4 +142,4 @@ AXDR:
 \x13\x02\x03\x19\x06\x06\x3C\x07\xE0\x07\x0A\x07\x08\x00\x00\x00\x00\x3C\x08\x00\x00\x00\x00\x00\x00\x03\x2A\x07\xE0\x07\x0A\x07\x08\x1E\x00\x00\x00\x3C\x08\x00\x00\x00\x01\x00\x00\x03\x34\x07\xE0\x07\x0A\x07\x09\x00\x00\x00\x00\x3C\x08\x00\x00\x00\x02\x00\x00\x03\x38
 ~~~
 
-In this example native is initialised with the same data structure seen in the previous examples but with an extra row. The _schema_ is used with DTypeValidate#to_data to convert _native_ to a DType object. The result can then converted to an AXDR string using the DType#to_axdr method.
+In this example _native_ is initialised with the same data structure seen in the previous examples but with an extra row. The _schema_ is used with DTypeValidate#to_data to convert _native_ to a DType object. The result can then converted to an AXDR string using the DType#to_axdr method.
