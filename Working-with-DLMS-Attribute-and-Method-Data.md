@@ -147,4 +147,9 @@ In this example native is initialised with the same data structure seen in the p
 
 # Conclusion
 
-This page demonstrates a work flow for moving from AXDR to local data format, performing basic validation, and then converting local data back to AXDR again. At the time of writing the project is very new so there is plenty of room for improvement to the existing methods and plenty of scope for additional features.
+This page demonstrates a work flow for using DLMSTrouble to:
+* Decode AXDR into local data objects
+* Validate structure of local data objects
+* Encode local data objects as AXDR
+
+At the time of writing this project is very new and so it is likely that these interfaces will evolve as time goes on. 
