@@ -97,7 +97,7 @@ Running the code produces the following output.
 is valid? true
 ~~~
 
-The terminal shows that _dtype_ conforms to the structure defined in _schema.
+The terminal shows that _dtype_ conforms to the structure defined in _schema_.
 
 # Encoding AXDR from DType Objects
 
