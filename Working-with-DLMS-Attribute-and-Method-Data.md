@@ -144,12 +144,3 @@ AXDR:
 ~~~
 
 In this example native is initialised with the same data structure seen in the previous examples but with an extra row. The _schema_ is used with DTypeValidate#to_data to convert _native_ to a DType object. The result can then converted to an AXDR string using the DType#to_axdr method.
-
-# Conclusion
-
-This page demonstrates a work flow for using DLMSTrouble to:
-* Decode AXDR into local data objects
-* Validate structure of local data objects
-* Encode local data objects as AXDR
-
-At the time of writing this project is very new and so it is likely that these interfaces will evolve as time goes on. 
